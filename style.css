@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+}
+
+textarea {
+  width: 100%;
+  background: #222;
+  color: #0f0;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.controls button {
+  margin-right: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.panel {
+  flex: 1;
+  background: #222;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#callStack div {
+  background: #4caf50;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+#console div {
+  background: #333;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+#callbackQueue div {
+  background: #ff9800;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+#microtaskQueue div {
+  background: #2196f3;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+.active {
+  border: 2px solid yellow;
+  transform: scale(1.05);
+}
+
+.stack-item {
+  background: #4caf50;
+}
+
+.callback-item {
+  background: #ff9800;
+}
+
+.microtask-item {
+  background: #2196f3;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

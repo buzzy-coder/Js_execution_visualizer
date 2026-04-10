@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JS Execution Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>JavaScript Execution Visualizer</h1>
+
+    <!-- Code Input -->
+    <textarea id="codeInput" rows="8">
+Type code here!!
+  </textarea>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button onclick="runAll()">Run</button>
+        <button onclick="runStep()">Step</button>
+        <button onclick="reset()">Reset</button>
+        <button onclick="loadExample()">Load Example</button>
+
+        <label style="margin-left: 20px;">Speed:</label>
+        <select id="speedControl">
+            <option value="1000">Slow</option>
+            <option value="500" selected>Medium</option>
+            <option value="200">Fast</option>
+        </select>
+    </div>
+
+    <h3 id="currentStepLabel">Step: -</h3>
+
+    <!-- Panels -->
+    <div class="container">
+
+        <div class="panel">
+            <h2>Call Stack</h2>
+            <div id="callStack"></div>
+        </div>
+
+        <div class="panel">
+            <h2>Console Output</h2>
+            <div id="console"></div>
+        </div>
+
+        <div class="panel">
+            <h2>Callback Queue</h2>
+            <div id="callbackQueue"></div>
+        </div>
+
+        <div class="panel">
+            <h2>Microtask Queue</h2>
+            <div id="microtaskQueue"></div>
+        </div>
+
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
