@@ -1,10 +1,14 @@
 # 🧠 JavaScript Execution Visualizer
 
-An interactive web-based tool that simulates how JavaScript executes code internally, focusing on the **Call Stack**, **Event Loop**, **Microtask Queue**, and **Callback Queue**.
+An interactive web-based simulator that demonstrates how JavaScript executes code internally, including the **Call Stack**, **Event Loop**, **Microtask Queue (Promises)**, and **Callback Queue (setTimeout)**.
+
+This project focuses on **visualizing execution flow step-by-step**, helping developers understand asynchronous behavior in JavaScript.
 
 ---
 
 ## 📸 Demo
+
+> Add your screenshot or GIF here
 
 ![Execution Visualizer](Screenshot.png)
 
@@ -12,21 +16,21 @@ An interactive web-based tool that simulates how JavaScript executes code intern
 
 ## 🚀 Features
 
-- 📌 Step-by-step execution of JavaScript code
-- 📊 Visual representation of:
-  - Call Stack
-  - Microtask Queue (Promises)
-  - Callback Queue (setTimeout)
-- ⚡ Event Loop simulation with correct priority handling
-- 🎮 Run, Step, and Reset controls
-- ⏱ Adjustable execution speed
-- 🧪 Preloaded example for quick demonstration
+- Step-by-step simulation of JavaScript execution  
+- Visual representation of:
+  - Call Stack  
+  - Microtask Queue (Promises)  
+  - Callback Queue (setTimeout)  
+- Event Loop simulation with correct priority handling  
+- Run, Step, and Reset controls  
+- Adjustable execution speed  
+- Preloaded example for quick demonstration  
 
 ---
 
 ## 🎯 Example
 
-### Input:
+### Input
 
     console.log("A");
 
@@ -36,17 +40,17 @@ An interactive web-based tool that simulates how JavaScript executes code intern
 
     console.log("D");
 
-### Execution Flow:
+### Execution Flow
 
-1. console.log("A") → pushed to Call Stack → executed  
-2. setTimeout → callback moved to Callback Queue  
-3. Promise.then → moved to Microtask Queue  
-4. console.log("D") → executed  
+1. `console.log("A")` executes immediately (Call Stack)  
+2. `setTimeout` schedules callback → Callback Queue  
+3. `Promise.then` schedules task → Microtask Queue  
+4. `console.log("D")` executes  
 5. Event Loop processes:
-   - Microtasks first → C
-   - Then Callback Queue → B
+   - Microtasks first → `C`  
+   - Then Callback Queue → `B`  
 
-### Final Output:
+### Final Output
 
     A
     D
@@ -57,7 +61,7 @@ An interactive web-based tool that simulates how JavaScript executes code intern
 
 ## 🏗 Architecture
 
-The system is modular and simulates the JavaScript runtime:
+The project is structured using modular design:
 
     User Code
        ↓
@@ -73,38 +77,33 @@ The system is modular and simulates the JavaScript runtime:
 
 ---
 
-
 ## 🧠 How It Works
 
-Instead of executing real JavaScript, this project:
+This project **simulates JavaScript execution instead of running actual code**.
 
-1. Parses input code using pattern-based detection  
-2. Converts it into a sequence of execution steps  
-3. Simulates:
-   - Synchronous execution using the Call Stack  
-   - Asynchronous scheduling using queues  
-4. Implements a custom event loop that:
-   - Executes all microtasks first (Promises)
-   - Then executes macrotasks (setTimeout)
-
-> ⚡ This project simulates JavaScript execution rather than running actual code, allowing full control over task scheduling and visualization.
+- The input code is parsed using pattern-based detection  
+- It is converted into structured execution steps  
+- A custom execution engine processes these steps  
+- The event loop ensures:
+  - All microtasks execute before macrotasks  
+  - Proper ordering of asynchronous operations  
 
 ---
 
 ## 🔍 What This Visualizer Demonstrates
 
-- How the call stack manages synchronous execution  
-- How asynchronous tasks are scheduled  
+- Call stack behavior in synchronous execution  
+- Scheduling of asynchronous tasks  
 - Difference between microtasks and macrotasks  
-- How the event loop prioritizes tasks  
-- Internal execution flow of JavaScript  
+- Event loop decision-making process  
+- Internal execution order of JavaScript  
 
 ---
 
 ## 💡 Motivation
 
-Understanding JavaScript's event loop and asynchronous behavior is often confusing.  
-This project was built to visually demonstrate how execution actually happens internally, making it easier to reason about async code.
+JavaScript’s event loop and asynchronous behavior are often difficult to understand conceptually.  
+This project provides a **visual and interactive way** to observe how execution actually happens internally.
 
 ---
 
@@ -113,25 +112,25 @@ This project was built to visually demonstrate how execution actually happens in
 - HTML  
 - CSS  
 - JavaScript (Vanilla JS)  
-- ES Modules (modular architecture)
+- ES Modules  
 
 ---
 
-## 🎯 Key Learning Outcomes
+## 🎯 Key Learnings
 
 - Deep understanding of JavaScript execution model  
 - Event loop and async behavior  
 - Microtask vs macrotask prioritization  
 - State-driven UI rendering  
-- System design and simulation thinking  
+- Designing a simulation engine  
 
 ---
 
 ## 📌 Future Improvements
 
 - Support for async/await  
-- AST-based parsing using tools like Acorn or Babel  
-- Smooth animations for event loop visualization  
+- AST-based parsing (Acorn/Babel)  
+- Smooth animations for transitions  
 - Breakpoints and debugging features  
 - Support for nested async operations  
 
@@ -140,3 +139,9 @@ This project was built to visually demonstrate how execution actually happens in
 ## 🧑‍💻 Author
 
 **Tanisha Mohapatra**
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
