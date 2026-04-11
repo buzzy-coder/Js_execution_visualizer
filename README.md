@@ -6,7 +6,7 @@ An interactive web-based tool that simulates how JavaScript executes code intern
 
 ## 📸 Demo
 
-![Execution Visualizer](./screenshot.png)
+![Execution Visualizer](Screenshot.png)
 
 ---
 
