@@ -73,27 +73,6 @@ The system is modular and simulates the JavaScript runtime:
 
 ---
 
-### 🔧 System Diagram
-
-          +------------------+
-          |   User Input     |
-          +------------------+
-                    ↓
-          +------------------+
-          |     Parser       |
-          +------------------+
-                    ↓
-          +------------------+
-          | Execution Engine |
-          +------------------+
-            ↓       ↓
-   +------------+  +--------------+
-   | Call Stack |  | Task Queues  |
-   +------------+  +--------------+
-            ↓
-       Console Output
-
----
 
 ## 🧠 How It Works
 
